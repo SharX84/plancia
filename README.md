@@ -2,7 +2,7 @@
 
 Strumenti di bordo per Star Citizen su telefono o tablet Android.
 
-Un piccolo programma sul PC da gioco legge la telemetria e la mostra sul tablet, sulla rete di casa: tachimetro con i riferimenti della nave, prua, carburante, scudi e scafo, viaggio quantum, posizione, parametri vitali, contratti e reputazione, schede tecniche delle navi, blueprint e set di armature.
+Un piccolo programma sul PC da gioco legge la telemetria e la mostra sul tablet, sulla rete di casa: tachimetro con i riferimenti della nave, prua, carburante, scudi e scafo, viaggio quantum, posizione, parametri vitali, contratti e reputazione, schede tecniche delle navi, blueprint e set di armature. Dalla sezione Comandi il tablet fa anche da pulsantiera: carrello, luci, porte, energia, modalità di volo e altro.
 
 ## Scarica
 
@@ -34,6 +34,8 @@ setx GRPC_CLIENT_SERVER_ENABLED true
 3. Nella pagina di Plancia sul PC, sezione **Collega**, riquadro **Telemetria del gioco**: incollala e premi **Salva**.
 
 La passphrase resta sul tuo PC e non viene mandata a tablet o telefono. Se nel gioco la rigeneri, va incollata di nuovo.
+
+4. Per usare i pulsanti della sezione **Comandi**, nelle stesse opzioni del gioco attiva anche **Trigger Actions**. Senza quella voce il gioco dà i dati ma non esegue i comandi.
 
 ## Aggiornamenti
 
