@@ -1,0 +1,47 @@
+# Plancia
+
+Strumenti di bordo per Star Citizen su telefono o tablet Android.
+
+Un piccolo programma sul PC da gioco legge la telemetria e la mostra sul tablet, sulla rete di casa: tachimetro con i riferimenti della nave, prua, carburante, scudi, parametri vitali, contratti e reputazione, blueprint e set di armature.
+
+## Scarica
+
+Prendi lo zip dell'ultima versione dalla pagina delle [versioni](https://github.com/SharX84/plancia/releases/latest) ed estrailo in una cartella a tua scelta.
+
+Serve un PC Windows con Star Citizen installato. Non c'è altro da installare.
+
+## Come si usa
+
+1. Fai doppio clic su `Plancia.exe`. Windows può avvisare che il programma non è riconosciuto, perché non è firmato: scegli **Ulteriori informazioni**, poi **Esegui comunque**.
+2. Si apre la pagina di Plancia con un QR code. Plancia resta attiva come icona vicino all'orologio: un clic riapre la pagina, il tasto destro la chiude.
+3. Sul tablet o telefono Android, collegato alla stessa rete Wi‑Fi, inquadra il QR code.
+4. Nella sezione **Collega** tocca **Scarica l'app Android**, installala, poi tocca **Apri nell'app**.
+5. Avvia Star Citizen. Quando entri in gioco la telemetria si collega da sola.
+
+Senza il gioco puoi premere **Prova con dati simulati** per vedere gli strumenti in funzione.
+
+## Attivare la telemetria del gioco
+
+Va fatto una volta sola. Apri il Prompt dei comandi, scrivi questa riga e premi Invio:
+
+```
+setx GRPC_CLIENT_SERVER_ENABLED true
+```
+
+Poi riavvia il launcher e Star Citizen. Vale per la versione LIVE 4.10.
+
+## Aggiornamenti
+
+Nella pagina sul PC, sezione **Collega**, pannello **Aggiornamenti**: premi **Controlla aggiornamenti**, poi **Installa**. I tuoi dati restano dove sono.
+
+I dati del gioco, come navi, missioni e blueprint, si aggiornano da soli quando esce una nuova versione di Star Citizen.
+
+## Riservatezza
+
+Plancia funziona solo sulla rete di casa. I tuoi dati restano sul tuo PC, nella cartella `.data` accanto a `Plancia.exe`. Plancia non legge la memoria del gioco e non lo modifica.
+
+## Note
+
+Progetto amatoriale, non affiliato a Cloud Imperium Games o Roberts Space Industries. Star Citizen è un marchio dei rispettivi proprietari.
+
+Copyright (c) 2026 SharX84. Tutti i diritti riservati. Vedi [LICENSE](LICENSE).
