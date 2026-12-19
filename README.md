@@ -18,6 +18,8 @@ Serve un PC Windows con Star Citizen installato. Non c'è altro da installare.
 4. Nella sezione **Collega** tocca **Scarica l'app Android**, installala, poi tocca **Apri nell'app**.
 5. Avvia Star Citizen. Quando entri in gioco la telemetria si collega da sola.
 
+Per non cercare più la cartella, nella sezione **Collega** sul PC premi **Crea icone sul Desktop**: crea le icone di Plancia e della pagina in Edge e in Chrome. Lì trovi anche **Apri la cartella di Plancia**.
+
 Senza il gioco puoi premere **Prova con dati simulati** per vedere gli strumenti in funzione.
 
 ## Attivare la telemetria del gioco
