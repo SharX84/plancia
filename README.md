@@ -2,7 +2,7 @@
 
 Strumenti di bordo per Star Citizen su telefono o tablet Android.
 
-Un piccolo programma sul PC da gioco legge la telemetria e la mostra sul tablet, sulla rete di casa: tachimetro con i riferimenti della nave, prua, carburante, scudi, parametri vitali, contratti e reputazione, blueprint e set di armature.
+Un piccolo programma sul PC da gioco legge la telemetria e la mostra sul tablet, sulla rete di casa: tachimetro con i riferimenti della nave, prua, carburante, scudi e scafo, viaggio quantum, posizione, parametri vitali, contratti e reputazione, schede tecniche delle navi, blueprint e set di armature.
 
 ## Scarica
 
@@ -22,13 +22,18 @@ Senza il gioco puoi premere **Prova con dati simulati** per vedere gli strumenti
 
 ## Attivare la telemetria del gioco
 
-Va fatto una volta sola. Apri il Prompt dei comandi, scrivi questa riga e premi Invio:
+Va fatto una volta sola.
+
+1. Apri il Prompt dei comandi, scrivi questa riga e premi Invio, poi riavvia il launcher e Star Citizen:
 
 ```
 setx GRPC_CLIENT_SERVER_ENABLED true
 ```
 
-Poi riavvia il launcher e Star Citizen. Vale per la versione LIVE 4.10.
+2. Dalla versione 5.0 il gioco chiede anche una passphrase. Nel gioco apri le **Opzioni**, cerca le impostazioni **Game Telemetry** e copia la passphrase.
+3. Nella pagina di Plancia sul PC, sezione **Collega**, riquadro **Telemetria del gioco**: incollala e premi **Salva**.
+
+La passphrase resta sul tuo PC e non viene mandata a tablet o telefono. Se nel gioco la rigeneri, va incollata di nuovo.
 
 ## Aggiornamenti
 
