@@ -36,6 +36,13 @@ Nella pagina sul PC, sezione **Collega**, pannello **Aggiornamenti**: premi **Co
 
 I dati del gioco, come navi, missioni e blueprint, si aggiornano da soli quando esce una nuova versione di Star Citizen.
 
+## Fonti dei dati
+
+- Schede tecniche delle navi, blueprint e missioni: [Star Citizen Wiki](https://api.star-citizen.wiki), dati della community estratti dai file di gioco.
+- Elenco delle navi, ruoli e foto: [UEX](https://uexcorp.space).
+
+Grazie a chi li mantiene. Plancia è gratuita e non ha scopo commerciale.
+
 ## Riservatezza
 
 Plancia funziona solo sulla rete di casa. I tuoi dati restano sul tuo PC, nella cartella `.data` accanto a `Plancia.exe`. Plancia non legge la memoria del gioco e non lo modifica.
