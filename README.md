@@ -41,11 +41,11 @@ Se Plancia dice **Gioco non trovato**, avvia il gioco una volta: lo riconosce me
 
 ## Sul secondo schermo del PC
 
-Fai doppio clic su `Apri in Chrome.cmd`: apre Plancia in una finestra di Chrome senza barre. Spostala sullo schermo che vuoi e premi F11. Sul PC non serve il codice.
+Fai doppio clic su `Apri in Chrome.cmd` oppure `Apri in Edge.cmd`: aprono Plancia in una finestra del browser senza barre. Spostala sullo schermo che vuoi e premi F11. Sul PC non serve il codice.
 
 ### Se il secondo schermo è touch
 
-Normalmente, toccando Plancia il gioco perde il controllo finché non ci clicchi di nuovo sopra. Per evitarlo, apri Plancia con `Apri in Chrome.cmd` e nella sezione **Collega** premi **Attiva modalità schermo touch**: i tocchi premono i pulsanti e il gioco resta attivo. Metti il gioco in finestra senza bordi (Borderless). In questa modalità la tastiera non scrive nella finestra di Plancia: per scrivere in un campo, disattivala.
+Normalmente, toccando Plancia il gioco perde il controllo finché non ci clicchi di nuovo sopra. Per evitarlo, apri Plancia con `Apri in Chrome.cmd` o `Apri in Edge.cmd` e nella sezione **Collega** premi **Attiva modalità schermo touch**: i tocchi premono i pulsanti e il gioco resta attivo. Metti il gioco in finestra senza bordi (Borderless). In questa modalità la tastiera non scrive nella finestra di Plancia: per scrivere in un campo, disattivala. Vale solo per la finestra aperta con quei due file, non per una normale scheda del browser.
 
 ## Aggiornamenti
 
