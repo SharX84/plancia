@@ -24,7 +24,7 @@ Senza il gioco puoi premere **Prova con dati simulati** per vedere gli strumenti
 
 Va fatto una volta sola.
 
-1. Apri il Prompt dei comandi, scrivi questa riga e premi Invio, poi riavvia il launcher e Star Citizen:
+1. Apri il Prompt dei comandi, scrivi questa riga e premi Invio. Poi chiudi del tutto il launcher, anche dall'icona vicino all'orologio, riaprilo e avvia Star Citizen:
 
 ```
 setx GRPC_CLIENT_SERVER_ENABLED true
@@ -36,6 +36,12 @@ setx GRPC_CLIENT_SERVER_ENABLED true
 La passphrase resta sul tuo PC e non viene mandata a tablet o telefono. Se nel gioco la rigeneri, va incollata di nuovo.
 
 4. Per usare i pulsanti della sezione **Comandi**, nelle stesse opzioni del gioco attiva anche **Trigger Actions**. Senza quella voce il gioco dà i dati ma non esegue i comandi.
+
+Se Plancia dice **Gioco non trovato**, avvia il gioco una volta: lo riconosce mentre è in esecuzione, anche se è installato in una cartella particolare.
+
+## Sul secondo schermo del PC
+
+Fai doppio clic su `Apri in Chrome.cmd`: apre Plancia in una finestra di Chrome senza barre. Spostala sullo schermo che vuoi e premi F11. Sul PC non serve il codice.
 
 ## Aggiornamenti
 
