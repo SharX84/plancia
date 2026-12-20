@@ -10,7 +10,7 @@ Strumenti di bordo per Star Citizen su tablet, telefono o secondo schermo del PC
 - **Comandi:** una pulsantiera che cambia con quello che fai.
 - **Contratti, blueprint e navi**, con le loro schede.
 - **Party e flotta:** vedi come stanno gli amici e chiedi aiuto con un tocco.
-- **Tactical Map:** party, richieste e chi sta andando da chi, in 3D.
+- **Tactical Map:** Stanton, Pyro e Nyx in 3D, con party, navi e richieste.
 
 ## Scarica
 
@@ -64,7 +64,7 @@ Tasto destro sull'icona vicino all'orologio, **Aggiorna Bridgewing**. Oppure sul
 - Tablet e telefoni entrano solo con il codice. **Cambia codice** li scollega tutti.
 - I tuoi dati restano sul PC, nella cartella `.data`. La passphrase è cifrata.
 - Bridgewing non legge la memoria del gioco e non lo modifica.
-- Nel party gli altri vedono nome, nave e dati di volo, posto, salute, scudi, scafo, luogo, server ed equipaggiamento, attraverso un servizio su internet. In una flotta, gli altri party vedono nome, nave, stato, luogo e server; le flotte collegate solo i party e le richieste. Se vai ad aiutare, si vedono anche meta e distanza. Nessuno può mandare comandi al tuo gioco. Fuori dal party non parte niente.
+- Nel party gli altri vedono nome, nave e dati di volo, posto, salute, scudi, scafo, luogo, server ed equipaggiamento, attraverso un servizio su internet. In una flotta, gli altri party vedono nome, nave, stato, luogo e server; le flotte collegate solo i party, le richieste e il ritrovo. Se vai ad aiutare, si vedono anche meta e distanza. Nessuno può mandare comandi al tuo gioco. Fuori dal party non parte niente.
 - Sul Wi‑Fi i dati non sono cifrati: usala sulla rete di casa.
 
 ## Fonti dei dati
