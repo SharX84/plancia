@@ -45,7 +45,7 @@ Metti il gioco in finestra senza bordi, poi apri **Impostazioni**, **Questo PC**
 
 ## Overlay sul gioco (in prova)
 
-Metti il gioco in finestra senza bordi, poi accendilo in **Impostazioni**, **Overlay**. Vedi la Tactical Map sopra il gioco, e con un party aperto anche i compagni. Lì scegli anche limiti di vita e scafo e colori. Premi **Ins** per cliccare sui riquadri, ripremilo per tornare al gioco. Nei compagni in alto c'è chi è più vicino a 0, in fondo chi è morto. L'interruttore **Overlay** sulla Tactical Map del telefono fa muovere insieme le due mappe.
+Metti il gioco in finestra senza bordi, poi accendilo in **Impostazioni**, **Overlay**. Vedi la Tactical Map sopra il gioco, e con un party aperto anche i compagni. Lì aggiungi i riquadri (mappe, compagni, avvisi), fino a 8, e scegli per ognuno cosa mostra, limiti e colori; anche dal pad, mentre giochi. Premi **Ins** per cliccare sui riquadri, ripremilo per tornare al gioco. Nei compagni in alto c'è chi è più vicino a 0, in fondo chi è morto. L'interruttore **Overlay** sulla Tactical Map del telefono fa muovere insieme le due mappe.
 
 ## Cockpit e Pilota
 
