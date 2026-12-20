@@ -45,7 +45,7 @@ Metti il gioco in finestra senza bordi, poi apri **Impostazioni**, **Questo PC**
 
 ## Cockpit e Pilota
 
-Premi la matita in alto: sposti, ridimensioni, togli e aggiungi i riquadri. Il tasto accanto apre i preset, fino a 4 per pagina. Lingua, colori e automatismi sono in **Impostazioni**, **Personalizza**.
+Premi la matita in alto: sposti, ridimensioni, togli e aggiungi i riquadri. Il tasto accanto apre i preset, fino a 4 per pagina. Lingua, colori, stile dei tasti e automatismi sono in **Impostazioni**, **Personalizza**.
 
 ## Party e flotta
 
