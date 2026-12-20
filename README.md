@@ -1,12 +1,16 @@
-# Plancia
+<img src="icon.png" width="96" alt="">
+
+# Bridgewing
 
 [English](README.en.md)
+
+**Fino alla versione 0.1.29 si chiamava Plancia.** Chi ce l'ha già la aggiorna come sempre: dati e impostazioni restano.
 
 Strumenti di bordo per Star Citizen su telefono o tablet Android.
 
 Un piccolo programma sul PC da gioco legge la telemetria e la mostra sul tablet, sulla rete di casa: tachimetro con i riferimenti della nave, prua, carburante, scudi e scafo, viaggio quantum, posizione, parametri vitali, contratti e reputazione, schede tecniche delle navi, blueprint e set di armature. Dalla sezione Comandi il tablet fa anche da pulsantiera: tasti grandi che cambiano da soli secondo quello che fai, a piedi, in volo, in combattimento, in estrazione, in recupero o in scansione, con i valori dal vivo e i comandi a portata di dito. Alcuni comandi si possono tenere premuti, come il ping e il limitatore di velocità. La sezione Impostazioni mostra anche come sta girando il gioco: fotogrammi, ping, memoria video, server. Ogni contratto ha la sua scheda: la descrizione che dà il gioco e i blueprint che può dare, con quelli che hai già e quelli che ti mancano. C'è anche l'elenco di tutti i contratti del gioco, da ordinare per blueprint che ti mancano. Cockpit e Pilota mostrano sei tasti adatti a quello che stai facendo, e l'icona vicino all'orologio avvisa quando esce una versione nuova.
 
-Nella sezione Navi ti fai il tuo hangar: scegli i componenti montati e i valori si ricalcolano. Con un party vedi come stanno gli amici mentre giocate. Su uno schermo largo e basso, per esempio 2560 x 720, Plancia usa da sola una disposizione fatta apposta.
+Nella sezione Navi ti fai il tuo hangar: scegli i componenti montati e i valori si ricalcolano. Con un party vedi come stanno gli amici mentre giocate. Su uno schermo largo e basso, per esempio 2560 x 720, Bridgewing usa da sola una disposizione fatta apposta.
 
 ## Scarica
 
@@ -16,13 +20,13 @@ Serve un PC Windows con Star Citizen installato. Non c'è altro da installare.
 
 ## Come si usa
 
-1. Fai doppio clic su `Plancia.exe`. Windows può avvisare che il programma non è riconosciuto, perché non è firmato: scegli **Ulteriori informazioni**, poi **Esegui comunque**.
-2. Si apre la pagina di Plancia con un QR code. Plancia resta attiva come icona vicino all'orologio: un clic riapre la pagina, il tasto destro la chiude.
+1. Fai doppio clic su `Bridgewing.exe`. Windows può avvisare che il programma non è riconosciuto, perché non è firmato: scegli **Ulteriori informazioni**, poi **Esegui comunque**.
+2. Si apre la pagina di Bridgewing con un QR code. Bridgewing resta attiva come icona vicino all'orologio: un clic riapre la pagina, il tasto destro la chiude.
 3. Sul tablet o telefono Android, collegato alla stessa rete Wi‑Fi, inquadra il QR code.
 4. Nella pagina che si apre tocca **Scarica l'app Android**, installala, poi tocca **Apri nell'app**.
 5. Avvia Star Citizen. Quando entri in gioco la telemetria si collega da sola.
 
-Per collegare un altro dispositivo premi il tasto con il QR code in alto. Per non cercare più la cartella, sul PC apri **Impostazioni**, sezione **Questo PC**, e premi **Crea icone sul Desktop**: crea le icone di Plancia, della finestra per il secondo schermo e della pagina in Edge e in Chrome. Lì trovi anche **Apri la cartella di Plancia**.
+Per collegare un altro dispositivo premi il tasto con il QR code in alto. Per non cercare più la cartella, sul PC apri **Impostazioni**, sezione **Questo PC**, e premi **Crea icone sul Desktop**: crea le icone di Bridgewing, della finestra per il secondo schermo e della pagina in Edge e in Chrome. Lì trovi anche **Apri la cartella di Bridgewing** e **Avvia con Windows**, che la fa partire da sola quando accendi il PC.
 
 Senza il gioco puoi premere **Prova con dati simulati** per vedere gli strumenti in funzione.
 
@@ -37,23 +41,23 @@ setx GRPC_CLIENT_SERVER_ENABLED true
 ```
 
 2. Dalla versione 5.0 il gioco chiede anche una passphrase. Nel gioco apri le **Opzioni**, cerca le impostazioni **Game Telemetry** e copia la passphrase.
-3. Nella pagina di Plancia sul PC apri **Impostazioni**, sezione **Gioco**, riquadro **Telemetria del gioco**: incollala e premi **Salva**.
+3. Nella pagina di Bridgewing sul PC apri **Impostazioni**, sezione **Gioco**, riquadro **Telemetria del gioco**: incollala e premi **Salva**.
 
 La passphrase resta sul tuo PC e non viene mandata a tablet o telefono. Se nel gioco la rigeneri, va incollata di nuovo.
 
 4. Per usare i pulsanti della sezione **Comandi**, nelle stesse opzioni del gioco attiva anche **Trigger Actions**. Senza quella voce il gioco dà i dati ma non esegue i comandi.
 
-Se Plancia dice **Gioco non trovato**, avvia il gioco una volta: lo riconosce mentre è in esecuzione, anche se è installato in una cartella particolare.
+Se Bridgewing dice **Gioco non trovato**, avvia il gioco una volta: lo riconosce mentre è in esecuzione, anche se è installato in una cartella particolare.
 
 ## Sul secondo schermo del PC, con il mouse o touch
 
-Nella pagina di Plancia sul PC apri **Impostazioni**, sezione **Questo PC**, riquadro **Secondo schermo**, e premi **Apri sul secondo schermo**. Plancia si apre in una finestra sua: quando la tocchi o ci clicchi, il gioco resta attivo e tiene tastiera, mouse e joystick. Metti il gioco in finestra senza bordi (Borderless). Sul PC non serve il codice.
+Nella pagina di Bridgewing sul PC apri **Impostazioni**, sezione **Questo PC**, riquadro **Secondo schermo**, e premi **Apri sul secondo schermo**. Bridgewing si apre in una finestra sua: quando la tocchi o ci clicchi, il gioco resta attivo e tiene tastiera, mouse e joystick. Metti il gioco in finestra senza bordi (Borderless). Sul PC non serve il codice.
 
 - Per spostarla, trascinala dal titolo. **Schermo intero**, **Sposta sull'altro schermo** e **Chiudi la finestra** sono in **Impostazioni**, sezione **Questo PC**, della finestra stessa.
-- Plancia ricorda schermo e posizione. Se la chiudi con la finestra aperta, la volta dopo la riapre da sola.
-- La tastiera passa a Plancia solo mentre scrivi in un campo. Invio, Esc o un tocco altrove la ridanno al gioco.
+- Bridgewing ricorda schermo e posizione. Se la chiudi con la finestra aperta, la volta dopo la riapre da sola.
+- La tastiera passa a Bridgewing solo mentre scrivi in un campo. Invio, Esc o un tocco altrove la ridanno al gioco.
 
-La finestra usa WebView2, un componente che Windows 11 ha già. Se sul tuo PC non si apre, usa `Apri in Edge.cmd` o `Apri in Chrome.cmd`: aprono Plancia nel browser senza barre, ma lì ogni tocco toglie il controllo al gioco.
+La finestra usa WebView2, un componente che Windows 11 ha già. Se sul tuo PC non si apre, usa `Apri in Edge.cmd` o `Apri in Chrome.cmd`: aprono Bridgewing nel browser senza barre, ma lì ogni tocco toglie il controllo al gioco.
 
 ## Il Cockpit, in nave e a piedi
 
@@ -88,15 +92,15 @@ In **Impostazioni**, sezione **Personalizza**, ogni dispositivo sceglie per sé:
 
 ## Party con gli amici
 
-1. Nella sezione **Social** premi **Crea party**: Plancia ti dà un codice di sei lettere.
-2. Dai il codice agli amici. Lo scrivono nella loro Plancia, sempre in **Social**.
+1. Nella sezione **Social** premi **Crea party**: Bridgewing ti dà un codice di sei lettere.
+2. Dai il codice agli amici. Lo scrivono nella loro Bridgewing, sempre in **Social**.
 3. Chi ha aperto il party decide chi far entrare, può nominare un delegato, allontanare qualcuno o metterlo tra gli osservatori.
 
 Si può stare in più party insieme, fino a 4. Tutti devono avere almeno la versione 0.1.22; per richieste di aiuto e flotta serve la 0.1.29.
 
 ## Richieste di aiuto, flotta e Tactical Map
 
-Nel party chiedi aiuto con un tocco: medico, riparazione, munizioni, rinforzi, scorta carico, carburante, passaggio. Plancia aggiunge da sola chi sei, il luogo e il server del gioco.
+Nel party chiedi aiuto con un tocco: medico, riparazione, munizioni, rinforzi, scorta carico, carburante, passaggio. Bridgewing aggiunge da sola chi sei, il luogo e il server del gioco.
 
 - Chi aiuta e chi ha chiesto possono annullare in ogni momento: l'altro riceve subito un avviso.
 - **Flotta:** unisce più party con un codice suo e si collega ad altre flotte, se entrambe accettano. Le richieste arrivano a proprietari e delegati.
@@ -107,21 +111,23 @@ Nel party chiedi aiuto con un tocco: medico, riparazione, munizioni, rinforzi, s
 
 Nella pagina sul PC apri **Impostazioni**, sezione **Aggiornamenti**: premi **Controlla aggiornamenti**, poi **Installa**. I tuoi dati restano dove sono.
 
+Bridgewing scarica da sola le versioni nuove, quando il gioco è chiuso, e le installi tu con un tocco. Se preferisci solo l'avviso, spegni **Scarica da sola le versioni nuove**.
+
 I dati del gioco, come navi, missioni e blueprint, si aggiornano da soli quando esce una nuova versione di Star Citizen.
 
 ## Fonti dei dati
 
 - Schede tecniche delle navi, blueprint e missioni: [Star Citizen Wiki](https://api.star-citizen.wiki), dati della community estratti dai file di gioco.
 - Elenco delle navi, ruoli e foto: [UEX](https://uexcorp.space).
-- Contratti, solo se l'hai installato tu nel gioco: [StarStrings di MrKraken](https://github.com/MrKraken/StarStrings). Plancia legge il file dalla cartella del gioco, non lo contiene e non lo invia.
+- Contratti, solo se l'hai installato tu nel gioco: [StarStrings di MrKraken](https://github.com/MrKraken/StarStrings). Bridgewing legge il file dalla cartella del gioco, non lo contiene e non lo invia.
 
-Grazie a chi li mantiene. Plancia è gratuita e non ha scopo commerciale.
+Grazie a chi li mantiene. Bridgewing è gratuita e non ha scopo commerciale.
 
 ## Riservatezza
 
-Plancia funziona sulla rete di casa. I tuoi dati restano sul tuo PC, nella cartella `.data` accanto a `Plancia.exe`. Plancia non legge la memoria del gioco e non lo modifica.
+Bridgewing funziona sulla rete di casa. I tuoi dati restano sul tuo PC, nella cartella `.data` accanto a `Bridgewing.exe`. Bridgewing non legge la memoria del gioco e non lo modifica.
 
-L'unica eccezione è il party, e solo finché ne hai uno aperto. In quel caso Plancia manda a chi è nel party, attraverso un servizio su internet: nome, nave e i suoi dati di volo, posto a bordo, salute, scudi, scafo, dove ti trovi e su che server del gioco, e armatura, armi e accessori che hai addosso. Se il party è in una flotta, anche gli altri suoi party vedono nome, nave, stato, luogo e server; le flotte collegate vedono solo i party, quante persone sono e dove, e le richieste. Se parti per aiutare qualcuno, si vede anche dove vai e quanto manca. Nessuno può mandare comandi al tuo gioco. Uscito dal party, non parte più niente.
+L'unica eccezione è il party, e solo finché ne hai uno aperto. In quel caso Bridgewing manda a chi è nel party, attraverso un servizio su internet: nome, nave e i suoi dati di volo, posto a bordo, salute, scudi, scafo, dove ti trovi e su che server del gioco, e armatura, armi e accessori che hai addosso. Se il party è in una flotta, anche gli altri suoi party vedono nome, nave, stato, luogo e server; le flotte collegate vedono solo i party, quante persone sono e dove, e le richieste. Se parti per aiutare qualcuno, si vede anche dove vai e quanto manca. Nessuno può mandare comandi al tuo gioco. Uscito dal party, non parte più niente.
 
 ## Note
 
