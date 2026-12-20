@@ -10,7 +10,7 @@ Ship instruments for Star Citizen on a tablet, a phone or a second screen of the
 - **Controls:** a button deck that changes with what you do.
 - **Contracts, blueprints and ships**, with their cards.
 - **Party and fleet:** see how your friends are doing and ask for help with one tap.
-- **Tactical Map:** parties, requests and who is going to whom, in 3D.
+- **Tactical Map:** parties, requests and who is going to whom, in 3D, and who is in Arena Commander.
 
 ## Download
 
@@ -45,7 +45,7 @@ Run the game in a borderless window, then open **Settings**, **This PC**, **Open
 
 ## Overlay on the game (trial)
 
-Set the game to a borderless window, then turn it on in **Settings**, **Overlay**. You see the Tactical Map over the game, and with a party open your companions too. Press **Insert** to click on the boxes, press it again to go back to the game. Among the companions, who is nearest to 0 is on top, who is dead at the bottom. The **Overlay** switch on the phone's Tactical Map makes the two maps move together.
+Set the game to a borderless window, then turn it on in **Settings**, **Overlay**. You see the Tactical Map over the game, and with a party open your companions too. There you also choose health and hull limits and colors. Press **Insert** to click on the boxes, press it again to go back to the game. Among the companions, who is nearest to 0 is on top, who is dead at the bottom. The **Overlay** switch on the phone's Tactical Map makes the two maps move together.
 
 ## Cockpit
 
@@ -68,7 +68,7 @@ Right button on the icon next to the clock, **Update Bridgewing**. Or on the PC:
 - Tablets and phones only get in with the code. **Change code** disconnects them all.
 - Your data stays on the PC, in the `.data` folder. The passphrase is encrypted.
 - Bridgewing does not read the game's memory and does not modify the game.
-- In a party the others see name, ship and flight data, seat, health, shields, hull, place, server and gear, through a service on the Internet. In a fleet, the other parties see name, ship, condition, place and server; linked fleets only the parties and the requests. If you go and help, they also see destination and distance. Nobody can send commands to your game. Outside a party nothing is sent.
+- In a party the others see name, ship and flight data, seat, health, shields, hull, place or Arena Commander mode, server and gear, through a service on the Internet. In a fleet, the other parties see name, ship, condition, place and server; linked fleets only the parties and the requests. If you go and help, they also see destination and distance. Nobody can send commands to your game. Outside a party nothing is sent.
 - On the Wi‑Fi the data is not encrypted: use it on your home network.
 
 ## Data sources
