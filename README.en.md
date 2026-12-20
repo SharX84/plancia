@@ -57,7 +57,7 @@ Requests and fleet: everyone needs 0.1.29 or later.
 
 ## Updates
 
-On the PC: **Settings**, **Updates**, **Check for updates**.
+Right button on the icon next to the clock, **Update Bridgewing**. Or on the PC: **Settings**, **Updates**.
 
 ## Security and privacy
 

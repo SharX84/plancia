@@ -57,7 +57,7 @@ Richieste e flotta: serve a tutti almeno la 0.1.29.
 
 ## Aggiornamenti
 
-Sul PC: **Impostazioni**, **Aggiornamenti**, **Controlla aggiornamenti**.
+Tasto destro sull'icona vicino all'orologio, **Aggiorna Bridgewing**. Oppure sul PC: **Impostazioni**, **Aggiornamenti**.
 
 ## Sicurezza e riservatezza
 
