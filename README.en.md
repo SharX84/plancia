@@ -45,7 +45,7 @@ Run the game in a borderless window, then open **Settings**, **This PC**, **Open
 
 ## Overlay on the game (trial)
 
-Set the game to a borderless window, then turn it on in **Settings**, **Overlay**. With a party open you see the Tactical Map and your companions over the game. Press **Insert** to click on the boxes, press it again to go back to the game.
+Set the game to a borderless window, then turn it on in **Settings**, **Overlay**. With a party open you see the Tactical Map and your companions over the game. Press **Insert** to click on the boxes, press it again to go back to the game. Among the companions, who has just taken the most damage is on top. The **Overlay** switch on the phone's Tactical Map makes the two maps move together.
 
 ## Cockpit
 

@@ -45,7 +45,7 @@ Metti il gioco in finestra senza bordi, poi apri **Impostazioni**, **Questo PC**
 
 ## Overlay sul gioco (in prova)
 
-Metti il gioco in finestra senza bordi, poi accendilo in **Impostazioni**, **Overlay**. Con un party aperto vedi Tactical Map e compagni sopra il gioco. Premi **Ins** per cliccare sui riquadri, ripremilo per tornare al gioco.
+Metti il gioco in finestra senza bordi, poi accendilo in **Impostazioni**, **Overlay**. Con un party aperto vedi Tactical Map e compagni sopra il gioco. Premi **Ins** per cliccare sui riquadri, ripremilo per tornare al gioco. Nei compagni in alto c'è chi ha appena preso più danni. L'interruttore **Overlay** sulla Tactical Map del telefono fa muovere insieme le due mappe.
 
 ## Cockpit e Pilota
 
