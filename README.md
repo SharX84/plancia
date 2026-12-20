@@ -43,6 +43,10 @@ setx GRPC_CLIENT_SERVER_ENABLED true
 
 Metti il gioco in finestra senza bordi, poi apri **Impostazioni**, **Questo PC**, **Apri sul secondo schermo**. Il gioco resta attivo mentre usi la finestra.
 
+## Overlay sul gioco (in prova)
+
+Metti il gioco in finestra senza bordi, poi accendilo in **Impostazioni**, **Overlay**. Con un party aperto vedi Tactical Map e compagni sopra il gioco. Premi **Ins** per cliccare sui riquadri, ripremilo per tornare al gioco.
+
 ## Cockpit e Pilota
 
 Premi la matita in alto: sposti, ridimensioni, togli e aggiungi i riquadri. Il tasto accanto apre i preset, fino a 4 per pagina. Lingua, colori, stile dei tasti e automatismi sono in **Impostazioni**, **Personalizza**.

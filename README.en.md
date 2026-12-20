@@ -43,6 +43,10 @@ setx GRPC_CLIENT_SERVER_ENABLED true
 
 Run the game in a borderless window, then open **Settings**, **This PC**, **Open on the second screen**. The game stays active while you use the window.
 
+## Overlay on the game (trial)
+
+Set the game to a borderless window, then turn it on in **Settings**, **Overlay**. With a party open you see the Tactical Map and your companions over the game. Press **Insert** to click on the boxes, press it again to go back to the game.
+
 ## Cockpit
 
 Press the pencil at the top: move, resize, remove and add panels. Language, colors and automatic behaviors are in **Settings**, **Customize**.
