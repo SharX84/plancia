@@ -43,17 +43,18 @@ setx GRPC_CLIENT_SERVER_ENABLED true
 
 Metti il gioco in finestra senza bordi, poi apri **Impostazioni**, **Questo PC**, **Apri sul secondo schermo**. Il gioco resta attivo mentre usi la finestra.
 
-## Cockpit
+## Cockpit e Pilota
 
-Premi la matita in alto: sposti, ridimensioni, togli e aggiungi i riquadri. Lingua, colori e automatismi sono in **Impostazioni**, **Personalizza**.
+Premi la matita in alto: sposti, ridimensioni, togli e aggiungi i riquadri. Il tasto accanto apre i preset, fino a 4 per pagina. Lingua, colori e automatismi sono in **Impostazioni**, **Personalizza**.
 
 ## Party e flotta
 
 1. In **Social** premi **Crea party** e dai il codice agli amici, oppure scrivi il loro.
-2. Per chiedere aiuto tocca la richiesta che ti serve. Si può annullare in ogni momento.
-3. Per unire più party, crea una flotta o scrivi il suo codice.
+2. **Permanente** resta aperto anche vuoto: si entra con codice e password, poi lo ritrovi nella lista.
+3. Per unire più party premi **Crea flotta**, poi **Invita un party**.
+4. Per chiedere aiuto apri **Richieste** nella Tactical Map.
 
-Richieste e flotta: serve a tutti almeno la 0.1.29.
+Party e flotte permanenti: serve a tutti almeno la 0.1.37.
 
 ## Aggiornamenti
 
@@ -65,6 +66,7 @@ Tasto destro sull'icona vicino all'orologio, **Aggiorna Bridgewing**. Oppure sul
 - I tuoi dati restano sul PC, nella cartella `.data`. La passphrase è cifrata.
 - Bridgewing non legge la memoria del gioco e non lo modifica.
 - Nel party gli altri vedono nome, nave e dati di volo, posto, salute, scudi, scafo, luogo, server ed equipaggiamento, attraverso un servizio su internet. In una flotta, gli altri party vedono nome, nave, stato, luogo e server; le flotte collegate solo i party, le richieste e il ritrovo. Chi vede la tua richiesta di munizioni vede anche le tue armi. Se vai ad aiutare, si vedono anche meta e distanza. Nessuno può mandare comandi al tuo gioco. Fuori dal party non parte niente.
+- Resti nel party finché non esci, anche se riavvii il PC. Di un party permanente il servizio conserva nome, ruolo e ultimo accesso di chi ne fa parte, e un'impronta della password.
 - Sul Wi‑Fi i dati non sono cifrati: usala sulla rete di casa.
 
 ## Fonti dei dati
