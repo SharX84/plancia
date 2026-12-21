@@ -48,7 +48,7 @@ Run the game in a borderless window, then open **Settings**, **This PC**, **Open
 
 ## Overlay on the game (trial)
 
-Set the game to a borderless window, then turn it on in **Settings**, **Overlay**. You see the Tactical Map over the game, and with a party open your companions too. There you add boxes (maps, companions, notices), up to 8, and choose for each what it shows, limits and colors; also from the pad, while you play. Press **Insert** to click on the boxes, press it again to go back to the game. Among the companions, who is nearest to 0 is on top, who is dead at the bottom. The **Overlay** switch on the phone's Tactical Map makes the two maps move together.
+Set the game to a borderless window, then turn it on in **Settings**, **Overlay**. You see the Tactical Map over the game, and with a party open your companions too. There you add boxes (maps, companions, notices, game performance), up to 8, and choose for each what it shows, limits and colors; also from the pad, while you play. Press **Insert** to click on the boxes, press it again to go back to the game. Among the companions, who is nearest to 0 is on top, who is dead at the bottom. The **Overlay** switch on the phone's Tactical Map makes the two maps move together.
 
 ## Cockpit
 
