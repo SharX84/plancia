@@ -49,7 +49,7 @@ Set the game to a borderless window, then turn it on in **Settings**, **Overlay*
 
 ## Cockpit
 
-Press the pencil at the top: move, resize, remove and add panels. Language, colors and automatic behaviors are in **Settings**, **Customize**.
+Press the pencil at the top: move, resize, remove and add panels. The button beside it opens the presets, up to 4 per page; the Cockpit has its own aboard and on foot. Aboard the Cockpit opens, on foot Pilot; the lock at the top holds the page. Language, colors, text size, ship in the Cockpit, key style and automatic behaviors are in **Settings**, **Customize**.
 
 ## Party and fleet
 
@@ -75,6 +75,7 @@ Right button on the icon next to the clock, **Update Bridgewing**. Or on the PC:
 
 - Ships, blueprints and missions: [Star Citizen Wiki](https://api.star-citizen.wiki), community data extracted from the game files.
 - List of ships, roles and photos: [UEX](https://uexcorp.space).
+- Ship outlines: "Sagome wireframe" by Bridgewing, drawn from scratch, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Measures from UEX, Star Citizen Wiki and [FleetYards](https://fleetyards.net).
 - Contracts, if you installed it in the game: [StarStrings by MrKraken](https://github.com/MrKraken/StarStrings). Bridgewing reads the file, does not contain it and does not send it.
 
 Thanks to the people who maintain them.

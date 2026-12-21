@@ -49,7 +49,7 @@ Metti il gioco in finestra senza bordi, poi accendilo in **Impostazioni**, **Ove
 
 ## Cockpit e Pilota
 
-Premi la matita in alto: sposti, ridimensioni, togli e aggiungi i riquadri. Il tasto accanto apre i preset, fino a 4 per pagina. Lingua, colori, stile dei tasti e automatismi sono in **Impostazioni**, **Personalizza**.
+Premi la matita in alto: sposti, ridimensioni, togli e aggiungi i riquadri. Il tasto accanto apre i preset, fino a 4 per pagina; il Cockpit ne ha di suoi in nave e a piedi. In nave si apre il Cockpit, a piedi Pilota; il lucchetto in alto tiene ferma la pagina. Lingua, colori, grandezza delle scritte, nave nel Cockpit, stile dei tasti e automatismi sono in **Impostazioni**, **Personalizza**.
 
 ## Party e flotta
 
@@ -77,6 +77,7 @@ Tasto destro sull'icona vicino all'orologio, **Aggiorna Bridgewing**. Oppure sul
 
 - Navi, blueprint e missioni: [Star Citizen Wiki](https://api.star-citizen.wiki), dati della community estratti dai file di gioco.
 - Elenco delle navi, ruoli e foto: [UEX](https://uexcorp.space).
+- Sagome delle navi: «Sagome wireframe» di Bridgewing, disegnate da zero, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Misure da UEX, Star Citizen Wiki e [FleetYards](https://fleetyards.net).
 - Contratti, se l'hai installato nel gioco: [StarStrings di MrKraken](https://github.com/MrKraken/StarStrings). Bridgewing legge il file, non lo contiene e non lo invia.
 
 Grazie a chi li mantiene.
