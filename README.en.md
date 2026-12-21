@@ -7,7 +7,7 @@
 Ship instruments for Star Citizen on a tablet, a phone or a second screen of the PC. Up to version 0.1.29 it was called Plancia.
 
 - **Cockpit:** speed, heading, fuel, shields, hull, quantum. You arrange the panels.
-- **Controls:** a button deck that changes with what you do.
+- **Controls:** a button deck that changes with what you do, and a keyboard that presses the game's keys.
 - **Contracts, blueprints and ships**, with their cards.
 - **Party and fleet:** see how your friends are doing and ask for help with one tap.
 - **Tactical Map:** parties, requests and who is going to whom, in 3D, and who is in Arena Commander.
@@ -19,9 +19,12 @@ Get the zip of the latest [version](https://github.com/SharX84/plancia/releases/
 ## How to use it
 
 1. Double-click `Bridgewing.exe`. If Windows warns you, choose **More info**, then **Run anyway**.
-2. With your tablet or phone, on the same Wi‑Fi network, point the camera at the QR code.
-3. On Android tap **Download the Android app**, install it, then tap **Open in the app**.
-4. Start Star Citizen.
+2. Choose how to open it: **Windows window**, recommended for the best compatibility, or **Browser**. You can change it in **Settings**, **This PC**.
+3. With your tablet or phone, on the same Wi‑Fi network, point the camera at the QR code. It is always at the top and in **Settings**, **Connect**, for any phone or tablet.
+4. On Android tap **Download the Android app**, install it, then tap **Open in the app**.
+5. Start Star Citizen.
+
+To open Bridgewing again double-click the icon next to the clock.
 
 If you use a firewall, allow `Bridgewing.exe`, incoming and outgoing.
 
@@ -51,6 +54,12 @@ Set the game to a borderless window, then turn it on in **Settings**, **Overlay*
 
 Press the pencil at the top: move, resize, remove and add panels. The button beside it opens the presets, up to 4 per page; the Cockpit has its own aboard and on foot. Aboard the Cockpit opens, on foot Pilot; the lock at the top holds the page. Language, colors, text size, ship in the Cockpit, key style and automatic behaviors are in **Settings**, **Customize**.
 
+In Pilot the figure moves with your health. To keep it still: **Customize**, **Pilot animation**.
+
+## Keyboard
+
+In **Controls**, **Keyboard**, each button presses a key of the game, only while the game is in front. Turn it on at the PC with **Turn the simulated keys on**. With **Edit** choose key, icon and name, or tie the button to a function of the game; **Add** makes a button of your own. The buttons also go in the bars of the Cockpit and Pilot. Eject, self-destruct and cargo drop are not there.
+
 ## Party and fleet
 
 1. In **Social** press **Create a party** and give the code to your friends, or enter theirs.
@@ -68,7 +77,8 @@ Right button on the icon next to the clock, **Update Bridgewing**. Or on the PC:
 - Tablets and phones only get in with the code. **Change code** disconnects them all.
 - Your data stays on the PC, in the `.data` folder. The passphrase is encrypted.
 - Bridgewing does not read the game's memory and does not modify the game.
-- In a party the others see name, ship and flight data, seat, health, shields, hull, place or Arena Commander mode, server and gear, through a service on the Internet. In a fleet, the other parties see name, ship, condition, place and server; linked fleets only the parties and the requests. If you go and help, they also see destination and distance. Nobody can send commands to your game. Outside a party nothing is sent.
+- The simulated keys stay off until you turn them on at the PC.
+- In a party the others see name, ship and flight data, seat, health, shields, hull, place or Arena Commander mode, server and gear, through a service on the Internet. In a fleet, the other parties see name, ship, condition, place and server; linked fleets only the parties, the requests and the meeting point. Whoever sees your ammo request also sees your weapons. If you go and help, they also see destination and distance. Nobody in the party can send commands to your game. Outside a party nothing is sent.
 - On the Wi‑Fi the data is not encrypted: use it on your home network.
 
 ## Data sources
@@ -76,6 +86,7 @@ Right button on the icon next to the clock, **Update Bridgewing**. Or on the PC:
 - Ships, blueprints and missions: [Star Citizen Wiki](https://api.star-citizen.wiki), community data extracted from the game files.
 - List of ships, roles and photos: [UEX](https://uexcorp.space).
 - Ship outlines: "Sagome wireframe" by Bridgewing, drawn from scratch, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Measures from UEX, Star Citizen Wiki and [FleetYards](https://fleetyards.net).
+- The game's default keys: [Star Citizen Wiki](https://starcitizen.tools/Guide:Controls), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - Contracts, if you installed it in the game: [StarStrings by MrKraken](https://github.com/MrKraken/StarStrings). Bridgewing reads the file, does not contain it and does not send it.
 
 Thanks to the people who maintain them.
