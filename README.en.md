@@ -10,7 +10,7 @@ Ship instruments for Star Citizen on a tablet, a phone or a second screen of the
 - **Controls:** a button deck that changes with what you do, and a keyboard that presses the game's keys.
 - **Contracts, blueprints and ships**, with their cards.
 - **Party and fleet:** see how your friends are doing and ask for help with one tap.
-- **Tactical Map:** parties, requests and who is going to whom, in 3D, and who is in Arena Commander.
+- **Tactical Map:** parties, beacons and who is going to whom, in 3D, who is in Arena Commander, and for a few seconds the ships destroyed and the pilots dead.
 
 ## Download
 
@@ -58,15 +58,15 @@ In Pilot the figure moves with your health. To keep it still: **Customize**, **P
 
 ## Keyboard
 
-In **Controls**, **Keyboard**, each button presses a key of the game, only while the game is in front. Turn it on at the PC with **Turn the simulated keys on**. With **Edit** choose key, icon and name, or tie the button to a function of the game; **Add** makes a button of your own. The buttons also go in the bars of the Cockpit and Pilot. Eject, self-destruct and cargo drop are not there.
+In **Controls**, **Keyboard**, each button presses a key of the game, only while the game is in front. Turn it on at the PC with **Turn the simulated keys on**. With **Edit** choose key, icon and name, or tie the button to a function of the game; **Add** makes a button of your own. When you choose a key it tells whether it already does something in the game or another button uses it. The buttons also go in the bars of the Cockpit and Pilot. Eject, self-destruct and cargo drop are not there.
 
 ## Party and fleet
 
 1. In **Social** press **Create a party** and give the code to your friends, or enter theirs.
-2. To ask for help tap the request you need. It can be called off at any time.
+2. To ask for help tap the beacon you need. It can be called off at any time.
 3. To join several parties, create a fleet or enter its code.
 
-Requests and fleet: everyone needs 0.1.29 or later.
+Beacons and fleet: everyone needs 0.1.29 or later.
 
 ## Updates
 
@@ -78,7 +78,7 @@ Right button on the icon next to the clock, **Update Bridgewing**. Or on the PC:
 - Your data stays on the PC, in the `.data` folder. The passphrase is encrypted.
 - Bridgewing does not read the game's memory and does not modify the game.
 - The simulated keys stay off until you turn them on at the PC.
-- In a party the others see name, ship and flight data, seat, health, shields, hull, place or Arena Commander mode, server and gear, through a service on the Internet. In a fleet, the other parties see name, ship, condition, place and server; linked fleets only the parties, the requests and the meeting point. Whoever sees your ammo request also sees your weapons. If you go and help, they also see destination and distance. Nobody in the party can send commands to your game. Outside a party nothing is sent.
+- In a party the others see name, ship and flight data, seat, health, shields, hull, place or Arena Commander mode, server, gear and, for a minute and a half, the ships you destroy or lose, through a service on the Internet. In a fleet, the other parties see name, ship, condition, place and server; linked fleets only the parties, the beacons and the meeting point. Whoever sees your ammo beacon also sees your weapons. If you go and help, they also see destination and distance. Nobody in the party can send commands to your game. Outside a party nothing is sent.
 - On the Wi‑Fi the data is not encrypted: use it on your home network.
 
 ## Data sources

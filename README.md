@@ -10,7 +10,7 @@ Strumenti di bordo per Star Citizen su tablet, telefono o secondo schermo del PC
 - **Comandi:** una pulsantiera che cambia con quello che fai, e una tastiera che preme i tasti del gioco.
 - **Contratti, blueprint e navi**, con le loro schede.
 - **Party e flotta:** vedi come stanno gli amici e chiedi aiuto con un tocco.
-- **Tactical Map:** Stanton, Pyro e Nyx in 3D, con party, navi e richieste, e chi è in Arena Commander.
+- **Tactical Map:** Stanton, Pyro e Nyx in 3D, con party, navi e beacon, chi è in Arena Commander, e per qualche secondo le navi distrutte e i piloti morti.
 
 ## Scarica
 
@@ -58,14 +58,14 @@ In Pilota il personaggio si muove con la tua salute. Per tenerlo fermo: **Person
 
 ## Tastiera
 
-In **Comandi**, **Tastiera**, ogni pulsante preme un tasto del gioco, solo mentre il gioco è in primo piano. Si accende sul PC con **Accendi i tasti simulati**. Con **Modifica** scegli tasto, icona e nome, oppure leghi il pulsante a una funzione del gioco; **Aggiungi** crea un pulsante tuo. I pulsanti si mettono anche nelle barre del Cockpit e di Pilota. Espulsione, autodistruzione e sgancio del carico non ci sono.
+In **Comandi**, **Tastiera**, ogni pulsante preme un tasto del gioco, solo mentre il gioco è in primo piano. Si accende sul PC con **Accendi i tasti simulati**. Con **Modifica** scegli tasto, icona e nome, oppure leghi il pulsante a una funzione del gioco; **Aggiungi** crea un pulsante tuo. Quando scegli un tasto ti dice se nel gioco fa già qualcosa o se lo usa un altro pulsante. I pulsanti si mettono anche nelle barre del Cockpit e di Pilota. Espulsione, autodistruzione e sgancio del carico non ci sono.
 
 ## Party e flotta
 
 1. In **Social** premi **Crea party** e dai il codice agli amici, oppure scrivi il loro.
 2. **Permanente** resta aperto anche vuoto. La prima volta si chiede con codice e password, ed entra chi accetti. Poi lo si ritrova nella lista.
 3. Per unire più party premi **Crea flotta**, poi **Invita un party**.
-4. Per chiedere aiuto apri **Richieste** nella Tactical Map.
+4. Per chiedere aiuto apri **Beacon** nella Tactical Map.
 
 Party e flotte permanenti: serve a tutti almeno la 0.1.38.
 
@@ -79,7 +79,7 @@ Tasto destro sull'icona vicino all'orologio, **Aggiorna Bridgewing**. Oppure sul
 - I tuoi dati restano sul PC, nella cartella `.data`. La passphrase è cifrata.
 - Bridgewing non legge la memoria del gioco e non lo modifica.
 - I tasti simulati restano spenti finché non li accendi sul PC.
-- Nel party gli altri vedono nome, nave e dati di volo, posto, salute, scudi, scafo, luogo o modalità di Arena Commander, server ed equipaggiamento, attraverso un servizio su internet. In una flotta, gli altri party vedono nome, nave, stato, luogo e server; le flotte collegate solo i party, le richieste e il ritrovo. Chi vede la tua richiesta di munizioni vede anche le tue armi. Se vai ad aiutare, si vedono anche meta e distanza. Nessuno del party può mandare comandi al tuo gioco. Fuori dal party non parte niente.
+- Nel party gli altri vedono nome, nave e dati di volo, posto, salute, scudi, scafo, luogo o modalità di Arena Commander, server, equipaggiamento e, per un minuto e mezzo, le navi che distruggi o perdi, attraverso un servizio su internet. In una flotta, gli altri party vedono nome, nave, stato, luogo e server; le flotte collegate solo i party, i beacon e il ritrovo. Chi vede il tuo beacon di munizioni vede anche le tue armi. Se vai ad aiutare, si vedono anche meta e distanza. Nessuno del party può mandare comandi al tuo gioco. Fuori dal party non parte niente.
 - Resti nel party finché non esci, anche se riavvii il PC. Di un party permanente il servizio conserva nome, ruolo e ultimo accesso di chi ne fa parte, i nomi di chi chiede o è stato allontanato, e un'impronta della password.
 - Sul Wi‑Fi i dati non sono cifrati: usala sulla rete di casa.
 
